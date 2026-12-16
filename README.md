@@ -28,6 +28,8 @@ Sample data only, no real customers.
 
 See the code that produces this: [customer-list-cleaner](https://github.com/scrubshub/customer-list-cleaner).
 
+Real-data example: [San Antonio 311 cleaning](https://github.com/scrubshub/sa311-property-maintenance-cleaning). 151,151 public city service records cleaned, no rows dropped.
+
 ## How it works
 1. **Send your file** through a private, secure link.
 2. **I clean and check it.** Duplicates merged, formats standardized, errors fixed.
