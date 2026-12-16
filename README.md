@@ -1,16 +1,21 @@
-## Hi there 👋
+# ScrubHub
 
-<!--
-**scrubshub/scrubshub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python data cleaning and preprocessing for messy CSV and Excel files.
 
-Here are some ideas to get you started:
+## What you get
+- Deduplicated, standardized, validated data
+- A before/after report showing exactly what changed
+- Reproducible Python scripts, not one-off spreadsheet edits
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Pricing
+- Basic: $85
+- Standard + Dashboard: $250
+- Custom pipelines: $35–50/hr
+
+Details at [scrubshub.net](https://scrubshub.net)
+
+## Portfolio
+Samples use public or synthetic data only. No client data is ever posted here.
+- San Antonio 311 property-maintenance cleaning (coming soon)
+
+Contact: christian.c@scrubshub.net
